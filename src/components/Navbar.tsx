@@ -46,7 +46,7 @@ export default function Navbar() {
       <motion.div aria-hidden="true" className="scroll-meter" style={{ scaleX: progress, ...(reduceMotion ? { transition: 'none' } : {}) }} />
       <header className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${solid ? 'border-[#101D32]/[.06] bg-white/95 shadow-[0_8px_30px_rgba(16,29,50,.08)] backdrop-blur-xl' : 'border-white/10 bg-[#0B1424]/15 backdrop-blur-[2px]'}`}>
         <div className="container flex h-[82px] items-center justify-between">
-          <BrandLogo light={!solid} />
+          <BrandLogo />
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary navigation">
             {links.map((link) => {
               const active = location.pathname === link.to || (link.to === '/#how-it-works' && location.hash === '#how-it-works')

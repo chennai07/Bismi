@@ -10,7 +10,7 @@ export default function Footer() {
     <footer className="bg-[#0B1424] text-white">
       <div className="container grid gap-x-10 gap-y-12 py-14 sm:grid-cols-2 md:py-20 lg:grid-cols-[1.4fr_.7fr_.85fr_1fr]">
         <div>
-          <BrandLogo light />
+          <BrandLogo />
           <p className="mt-5 max-w-[300px] text-sm leading-7 text-white/55">Thoughtful home appliance repair and maintenance for households across Chennai.</p>
           <div className="mt-6 flex items-center gap-2">
             <span aria-label="Social profiles can be configured" className="grid size-9 place-items-center rounded-full border border-white/10 bg-white/[.05] text-white/65"><Globe2 size={16} /></span>

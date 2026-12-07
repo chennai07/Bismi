@@ -105,7 +105,7 @@ export default function WhatsAppWidget({
         >
           <header className="flex items-center justify-between gap-3 bg-[#14243A] px-4 py-3.5 text-white">
             <div className="flex min-w-0 items-center gap-3">
-              <BrandLogo light />
+              <BrandLogo compact />
               <div className="min-w-0 border-l border-white/15 pl-3">
                 <p className="truncate text-sm font-bold">Bismi Support</p>
                 <p className="mt-0.5 flex items-center gap-1.5 text-[.68rem] text-white/65">

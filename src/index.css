@@ -45,9 +45,6 @@ a { color: inherit; }
 .image-skeleton { background: linear-gradient(110deg, #e8edf4 8%, #f6f8fb 18%, #e8edf4 33%); background-size: 200% 100%; animation: skeleton 1.4s linear infinite; }
 .hero-image-skeleton { background: linear-gradient(110deg, #111e33 8%, #22334e 18%, #111e33 33%); background-size: 200% 100%; animation: skeleton 1.4s linear infinite; }
 .scroll-meter { position: fixed; inset: 0 auto auto 0; z-index: 80; height: 2px; background: var(--orange); transform-origin: left; }
-.logo-mark { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 13px; color: white; background: linear-gradient(145deg, #4388ff, #2861d4); box-shadow: 0 8px 22px rgba(52,120,246,.28); }
-.logo-mark svg { grid-area: 1 / 1; }
-.logo-mark svg:last-child { transform: translate(4px, 4px) rotate(-35deg); }
 .mobile-link { border-bottom: 1px solid rgba(16,29,50,.08); }
 .faq-button[aria-expanded="true"] .faq-icon { color: white; background: var(--blue); transform: rotate(45deg); }
 
